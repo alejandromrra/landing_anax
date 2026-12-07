@@ -1,4 +1,5 @@
 .git
-README.md
-Dockerfile
+.gitignore
 .dockerignore
+README.md
+*.md
